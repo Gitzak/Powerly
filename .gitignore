@@ -1,0 +1,45 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Local build tools, packages and installer outputs
+/build/
+/dist/
+/tools/
+*.spec
+*.exe
+*.msi
+*.log
+*.tmp
+
+# Local previews (keep docs/ and assets/ in the repository)
+/preview.wav
+/themes.png
+
+# Local settings and secrets
+settings.ini
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Editors and operating systems
+.vscode/
+.idea/
+.vs/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
